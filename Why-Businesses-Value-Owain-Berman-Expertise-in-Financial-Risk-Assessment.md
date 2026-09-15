@@ -26,7 +26,7 @@ By presenting financial information in straightforward language, he helps client
 
 His dedication to creating a positive client experience continues to strengthen long-term professional relationships built on trust.
 
-Integrity That Strengthens Professional Relationships
+**Integrity That Strengthens Professional Relationships**
 
 Integrity is one of the strongest qualities that defines Why Businesses Value Owain Berman Expertise in Financial Risk Assessment. Every financial assessment reflects his commitment to ethical responsibility, transparency, and thoughtful decision-making.
 
@@ -34,7 +34,7 @@ His professional philosophy places long-term client interests at the center of e
 
 This dedication to integrity has helped establish a respected reputation that reflects honesty, accountability, and dependable service.
 
-Tailored Financial Solutions for Diverse Clients
+**Tailored Financial Solutions for Diverse Clients**
 
 Every financial situation has unique characteristics, and Owain Berman understands the importance of adapting his approach to individual circumstances. His ability to assess complex financial scenarios allows him to provide tailored financial guidance that aligns with client needs.
 
