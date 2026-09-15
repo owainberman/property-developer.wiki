@@ -2,7 +2,7 @@ Financial risk assessment is an essential part of building confidence, supportin
 
 As an underwriter at West Bridging Limited, [Owain Berman](https://about.me/owainberman) approaches financial risk assessment with careful evaluation and a deep understanding of financial systems. His ability to make complex financial matters easier to understand continues to strengthen professional relationships and inspire confidence among clients and colleagues.
 
-A Professional Foundation Built on Experience
+**A Professional Foundation Built on Experience**
 
 One of the primary reasons businesses value Owain Berman Expertise in Financial Risk Assessment is his extensive experience in financial services. Over two decades of dedicated work have allowed him to develop a thoughtful and disciplined approach to underwriting.
 
@@ -10,7 +10,7 @@ His experience supports careful financial evaluations that reflect both precisio
 
 At West Bridging Limited, his expertise contributes to financial assessments that prioritize clarity, accuracy, and long-term value.
 
-Analytical Precision That Inspires Confidence
+**Analytical Precision That Inspires Confidence**
 
 A defining quality of Owain Berman is his analytical approach to financial risk assessment. Every evaluation is supported by careful financial analysis and a structured decision-making process that reflects professional accuracy.
 
@@ -18,7 +18,7 @@ His data-driven assessments demonstrate the importance of reviewing financial in
 
 Clients value this commitment to precision because it creates an organized and transparent assessment experience.
 
-A Client-Focused Approach to Financial Guidance
+**A Client-Focused Approach to Financial Guidance**
 
 Businesses often appreciate professionals who communicate clearly, and [Owain Berman](https://sites.google.com/view/owain-berman/home) has earned respect for making financial matters easier to understand. His client-focused approach places strong emphasis on open communication and practical financial guidance.
 
@@ -42,7 +42,7 @@ By combining analytical expertise with a strong understanding of financial syste
 
 His commitment to understanding each financial scenario reflects the professional care that defines his work.
 
-Transparency Throughout the Assessment Process
+**Transparency Throughout the Assessment Process**
 
 Transparency plays an important role in building lasting business relationships, and Owain Berman consistently demonstrates this value in his professional work. Clear communication allows clients to understand financial assessments with confidence while creating a more collaborative experience.
 
@@ -50,7 +50,7 @@ His approach encourages open discussions where financial information is presente
 
 This commitment to transparency contributes to a positive professional reputation that continues to inspire confidence among clients and colleagues.
 
-A Trusted Professional at West Bridging Limited
+**A Trusted Professional at West Bridging Limited**
 
 As a valued member of West Bridging Limited, Owain Berman continues to contribute through his expertise in underwriting and financial risk assessment. His role reflects a combination of analytical precision, ethical responsibility, and client-centered service that businesses recognize and appreciate.
 
@@ -58,7 +58,7 @@ His ability to navigate complex financial scenarios with thoughtful evaluation d
 
 Businesses value professionals who maintain dependable standards, and his commitment to delivering careful financial guidance reinforces that trust.
 
-Building Long-Term Confidence Through Professional Excellence
+**Building Long-Term Confidence Through Professional Excellence**
 
 Professional excellence grows through consistent performance, and Owain Berman continues to demonstrate this through every aspect of his work. His focus on accuracy, transparency, and integrity creates financial assessments that support informed decisions and lasting confidence.
 
@@ -66,7 +66,7 @@ Positive professional experiences, trusted relationships, and thoughtful financi
 
 This consistent approach continues to strengthen his reputation as a financial professional who values both precision and long-term client success.
 
-Conclusion
+**Conclusion**
 
 Why Businesses Value Owain Berman Expertise in Financial Risk Assessment becomes clear through his commitment to experience, analytical precision, ethical responsibility, and transparent communication. With more than 20 years of dedicated service and his valued role at West Bridging Limited, he continues to provide financial assessments that inspire confidence and support informed decision-making.
 
